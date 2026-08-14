@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slider</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400&family=Yeseva+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="projects">
+      <section class="slider" aria-label="Completed projects">
+        <nav class="slider__nav" aria-label="Projects">
+          <button class="slider__tab active" type="button" data-slide="0">
+            Rostov-on-Don, Admiral
+          </button>
+          <button class="slider__tab" type="button" data-slide="1">
+            Sochi Thieves
+          </button>
+          <button class="slider__tab" type="button" data-slide="2">
+            Rostov-on-Don Patriotic
+          </button>
+        </nav>
+
+        <div class="slides">
+          <article class="slide active" aria-hidden="false">
+            <div class="slide__info">
+              <div class="slide__heading">
+                <h1>Completed<br />projects</h1>
+                <span></span>
+              </div>
+              <p class="slide__description">
+                Only a small part of the work performed by our company is
+                presented on the site. For 14 years on in the construction
+                market we have made happy more than 1000 families
+              </p>
+              <dl class="project-data">
+                <div>
+                  <dt>City:</dt>
+                  <dd>Rostov-on-Don<br />LCD admiral</dd>
+                </div>
+                <div>
+                  <dt>Apartment area:</dt>
+                  <dd>81 m2</dd>
+                </div>
+                <div>
+                  <dt>Repair time:</dt>
+                  <dd>3.5 months</dd>
+                </div>
+                <div>
+                  <dt>Repair cost:</dt>
+                  <dd>Upon request</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="slide__image">
+              <img
+                src="images/Rostov_on_Don_Admiral.png"
+                alt="Rostov-on-Don Admiral interior"
+              />
+            </div>
+          </article>
+
+          <article class="slide" aria-hidden="true">
+            <div class="slide__info">
+              <div class="slide__heading">
+                <h1>Completed<br />projects</h1>
+                <span></span>
+              </div>
+              <p class="slide__description">
+                Only a small part of the work performed by our company is
+                presented on the site. For 14 years on in the construction
+                market we have made happy more than 1000 families
+              </p>
+              <dl class="project-data">
+                <div>
+                  <dt>City:</dt>
+                  <dd>Sochi<br />Thieves</dd>
+                </div>
+                <div>
+                  <dt>Apartment area:</dt>
+                  <dd>105 m2</dd>
+                </div>
+                <div>
+                  <dt>Repair time:</dt>
+                  <dd>4 months</dd>
+                </div>
+                <div>
+                  <dt>Repair cost:</dt>
+                  <dd>Upon request</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="slide__image">
+              <img src="images/Sochi_Thieves.png" alt="Sochi interior" />
+            </div>
+          </article>
+
+          <article class="slide" aria-hidden="true">
+            <div class="slide__info">
+              <div class="slide__heading">
+                <h1>Completed<br />projects</h1>
+                <span></span>
+              </div>
+              <p class="slide__description">
+                Only a small part of the work performed by our company is
+                presented on the site. For 14 years on in the construction
+                market we have made happy more than 1000 families
+              </p>
+              <dl class="project-data">
+                <div>
+                  <dt>City:</dt>
+                  <dd>Rostov-on-Don<br />Patriotic</dd>
+                </div>
+                <div>
+                  <dt>Apartment area:</dt>
+                  <dd>93 m2</dd>
+                </div>
+                <div>
+                  <dt>Repair time:</dt>
+                  <dd>3 months</dd>
+                </div>
+                <div>
+                  <dt>Repair cost:</dt>
+                  <dd>Upon request</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="slide__image">
+              <img
+                src="images/Rostov_on_Don_Patriotic.png"
+                alt="Rostov-on-Don Patriotic interior"
+              />
+            </div>
+          </article>
+        </div>
+
+        <div class="slider__controls">
+          <button
+            class="slider__arrow prev"
+            type="button"
+            aria-label="Previous slide"
+          >
+            <svg viewBox="0 0 42 14" aria-hidden="true">
+              <path d="M7 1 1 7l6 6M1 7h41" />
+            </svg>
+          </button>
+          <div class="slider__dots" aria-label="Choose a slide">
+            <button
+              class="dot active"
+              type="button"
+              data-slide="0"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              class="dot"
+              type="button"
+              data-slide="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              class="dot"
+              type="button"
+              data-slide="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+          <button
+            class="slider__arrow next"
+            type="button"
+            aria-label="Next slide"
+          >
+            <svg viewBox="0 0 42 14" aria-hidden="true">
+              <path d="m35 1 6 6-6 6M41 7H0" />
+            </svg>
+          </button>
+        </div>
+      </section>
+    </main>
+    <script src="data.js"></script>
+  </body>
+</html>

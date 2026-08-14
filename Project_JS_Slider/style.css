@@ -1,0 +1,136 @@
+:root {
+  --background: #131313;
+  --gold: #e3b873;
+  --text: #ffffff;
+  --muted: #ffffff4d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: "Nunito Sans", Arial, sans-serif;
+}
+
+.projects { min-height: 100vh; background: var(--background); }
+
+.slider {
+  position: relative;
+  width: min(100%, 1440px);
+  min-height: 780px;
+  margin: 0 auto;
+  padding-top: 107px;
+}
+
+.slider__nav {
+  display: flex;
+  align-items: flex-start;
+  gap: 60px;
+  width: 739px;
+  margin: 0 0 42px 623px;
+  white-space: nowrap;
+}
+
+.slider__tab {
+  padding: 0 0 7px;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font: 14px/19px "Yeseva One", Georgia, serif;
+  text-transform: uppercase;
+}
+
+.slider__tab.active { color: var(--gold); border-bottom-color: var(--gold); }
+.slides { position: relative; }
+
+.slide {
+  display: grid;
+  grid-template-columns: 392px 739px;
+  column-gap: 67px;
+  width: 1171px;
+  margin: 0 auto;
+  align-items: start;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  transition: opacity .35s ease, visibility .35s ease;
+}
+
+.slide.active { position: relative; opacity: 1; visibility: visible; pointer-events: auto; }
+.slide__info { padding-top: 2px; }
+.slide__heading { display: flex; align-items: center; gap: 54px; }
+
+.slide__heading h1 {
+  margin: 0;
+  color: var(--gold);
+  font: 27px/37px "Yeseva One", Georgia, serif;
+  letter-spacing: -0.07em;
+  text-transform: uppercase;
+}
+
+.slide__heading span { width: 92px; height: 1px; background: var(--gold); margin-top: 30px; }
+
+.slide__description {
+  width: 442px;
+  margin: 34px 0 38px;
+  font-size: 14px;
+  line-height: 27px;
+}
+
+.project-data { display: grid; grid-template-columns: 190px 190px; row-gap: 31px; margin: 0; }
+.project-data div { min-height: 77px; }
+
+.project-data dt {
+  margin: 0 0 9px;
+  color: var(--gold);
+  font: 18px/25px "Yeseva One", Georgia, serif;
+  text-transform: uppercase;
+}
+
+.project-data dd { margin: 0; font-size: 13px; line-height: 21px; }
+.slide__image { width: 739px; height: 562px; line-height: 0; }
+.slide__image img { display: block; width: 739px; height: 562px; }
+
+.slider__controls {
+  display: flex;
+  align-items: center;
+  gap: 29px;
+  position: absolute;
+  left: calc((100% - 1171px) / 2);
+  top: 642px;
+}
+
+.slider__arrow { width: 42px; height: 14px; padding: 0; border: 0; background: transparent; color: var(--text); cursor: pointer; }
+.slider__arrow svg { width: 42px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.3; }
+.slider__dots { display: flex; gap: 17px; }
+
+.dot { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 50%; background: #ffffff4d; cursor: pointer; }
+.dot.active { background: var(--text); }
+button:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
+@media (max-width: 1200px) {
+  .slider { min-height: auto; padding: 70px 7vw 90px; }
+  .slider__nav { width: auto; margin: 0 0 36px 46%; gap: clamp(20px, 4vw, 60px); }
+  .slide { width: 100%; grid-template-columns: minmax(280px, 35%) minmax(0, 1fr); column-gap: 6vw; }
+  .slide__description { width: auto; }
+  .slide__image, .slide__image img { width: 100%; height: auto; }
+  .slider__controls { position: static; margin-top: 24px; }
+}
+
+@media (max-width: 720px) {
+  .slider { padding: 36px 24px 55px; }
+  .slider__nav { width: 100%; margin-left: 0; justify-content: flex-start; overflow-x: auto; gap: 28px; }
+  .slide, .slide.active { display: flex; flex-direction: column-reverse; gap: 30px; }
+  .slide__info { width: 100%; }
+  .slide__heading { gap: 28px; }
+  .slide__heading h1 { font-size: 23px; line-height: 31px; }
+  .slide__heading span { width: 55px; }
+  .project-data { grid-template-columns: 1fr 1fr; column-gap: 18px; }
+  .slide__image { width: 100%; height: auto; }
+}
